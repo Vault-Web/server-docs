@@ -25,11 +25,11 @@ issues a replacement cookie and access token. A replay of a recognized revoked
 token is rejected and recorded as a security event. Signing in again replaces
 the previous refresh token for that account.
 
-Logging out clears the portal's local sign-in state. The logout endpoint can
-revoke the refresh token when it receives it. The current browser cookie is
-scoped to the refresh path, so operators should avoid promising that browser
-logout revokes every credential. An already issued access token can remain
-valid until expiry.
+Logging out clears the portal's local sign-in state. The browser calls
+`POST /api/auth/refresh/logout` within the refresh cookie's scope. The server
+revokes the session identified by that cookie and expires the cookie at the
+same path. An already issued access token can remain valid until expiry, while
+renewal operations that require the revoked refresh session are denied.
 
 ## Signing keys and safe operation
 
