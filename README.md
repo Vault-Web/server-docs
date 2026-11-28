@@ -26,7 +26,7 @@ This documentation covers the production deployment path for:
 ## Key References
 
 - Main deploy guide:
-  - [deploy/README.md](../../README.md)
+  - [Vault Web Deploy guide](https://github.com/Vault-Web/deploy/blob/main/README.md)
 - Headscale overview:
   - [headscale/README.md](./headscale/README.md)
 - Syncthing overview:
