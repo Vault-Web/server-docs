@@ -16,6 +16,12 @@ https://github.com/Vault-Web/vault-web
 - Frontend integration of external services (e.g., file management via Cloud Page)
 - Modular structure: services stay independent and connect only via APIs
 
+## Guides
+
+- [Chat delivery and device troubleshooting](chats.md)
+- [Accounts, authentication and sessions](user-session.md)
+- [End-to-end encryption](e2ee/README.md)
+
 ## Why This Matters
 
 Vault Web is not meant to be a monolithic "everything-in-one" server, but a stable, extensible base. This keeps the ecosystem flexible and allows it to grow without tightly coupling or blocking existing services.
