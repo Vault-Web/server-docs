@@ -10,7 +10,7 @@ This section documents how Syncthing is used in this project to synchronize Vaul
 
 ## How Syncthing Fits Into Vault Web
 
-- Vault Web Cloud Page stores user files on the server under `/data/vault-users/<username>`.
+- Cloud Page stores files in each account's assigned directory under `CLOUD_HOST_ROOT`.
 - Syncthing synchronizes those files to user devices for direct editing in local file explorers.
 - Cloud Page does not require separate object storage in this setup; it uses server filesystem paths.
 

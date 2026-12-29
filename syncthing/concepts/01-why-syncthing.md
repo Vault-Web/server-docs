@@ -65,7 +65,7 @@ This allows users to edit files in local file explorers while keeping server-sid
 
 Path model in this project:
 
-- host storage: `/data/vault-users/<user>`
+- host storage: `<CLOUD_HOST_ROOT>/<user>` for a user directory named `<user>`
 - Cloud Page container view: `/host-cloud/<user>`
 - Syncthing container view: `/vault-user`
 
